@@ -21,3 +21,9 @@ PROJECTS = {
                 [field("activity", "Processing activity"), LIKELIHOOD, IMPACT,
                  field("residual", "Residual risk score (1–25)", "integer", default=6), DATE, STATUS], "privacy"),
 }
+
+# Additional workflow fields
+PROJECTS[57]["fields"].extend([
+    field('subjects', 'Affected groups', 'text', (), ''),
+    field('measures', 'Mitigation measures', 'long', (), ''),
+])
